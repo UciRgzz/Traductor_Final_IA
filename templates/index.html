@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>PortafolioIA | Asistente de portafolios universitarios</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%233B82F6'><path d='M4 6h16v2H4V6zm2-4h12v2H6V2zm16 4H2v16h20V6zM4 8h16v10H4V8z'/></svg>">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">✨</span>
+        <span class="logo-text">PortafolioIA</span>
+        <span class="logo-badge">BETA</span>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+        🌙
+      </button>
+    </div>
+  </header>
+
+  <main class="main">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <button class="btn-new-chat" id="btnReset">
+          ✨ Nueva conversación
+        </button>
+      </div>
+      <div class="history-label">📜 Historial</div>
+      <div class="history-list" id="historyList"></div>
+      <div class="history-empty" id="historyEmpty">
+        Sin conversaciones previas
+      </div>
+    </aside>
+
+    <section class="chat-section">
+      <div class="chat-header" id="chatHeader">
+        🤖 Asistente IA • Listo para ayudarte
+      </div>
+      <div class="chat-box" id="chatBox"></div>
+      <div class="options-bar" id="optionsBar"></div>
+      <div class="input-area">
+        <label class="btn-upload" title="Subir portafolio existente (HTML)">
+          📎
+          <input type="file" id="fileInput" accept=".html,text/html" hidden>
+        </label>
+        <div class="input-wrapper">
+          <textarea
+            id="userInput"
+            placeholder="Escribe tu mensaje aquí... Presiona Enter para enviar"
+            rows="1"
+            autocomplete="off"
+          ></textarea>
+        </div>
+        <button class="btn-send" id="btnSend">
+          ➤
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/js/chat.js"></script>
+</body>
+</html>
